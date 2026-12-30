@@ -24,7 +24,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Inicio"
-        android:layout_marginTop="80dp"
+        android:layout_marginTop="100dp"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
@@ -32,80 +32,104 @@
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:orientation="vertical"
         android:gravity="center_horizontal"
+        android:orientation="vertical"
         android:paddingTop="32dp"
+        app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/initial"
-        app:layout_constraintBottom_toBottomOf="parent">
+        app:layout_constraintVertical_bias="0.0">
 
-        <!-- 3 Horizontal Rounded Square Buttons -->
+        <!-- 4 Horizontal Rounded Square Buttons -->
         <LinearLayout
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:gravity="center">
+            android:gravity="center"
+            android:orientation="horizontal">
 
             <!-- Button 1: House / Home -->
             <androidx.cardview.widget.CardView
                 android:id="@+id/btnHome"
-                android:layout_width="80dp"
-                android:layout_height="80dp"
-                android:layout_margin="12dp"
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:layout_margin="6dp"
                 android:clickable="true"
                 android:focusable="true"
                 android:foreground="?attr/selectableItemBackground"
                 app:cardBackgroundColor="#FFFFFF"
-                app:cardCornerRadius="20dp"
+                app:cardCornerRadius="18dp"
                 app:cardElevation="6dp">
 
                 <ImageView
-                    android:layout_width="36dp"
-                    android:layout_height="36dp"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
                     android:layout_gravity="center"
                     android:contentDescription="Inicio"
                     android:src="@drawable/ic_home" />
             </androidx.cardview.widget.CardView>
 
-            <!-- Button 2: Medical -->
+            <!-- Button 2: Medical / Doctor -->
             <androidx.cardview.widget.CardView
                 android:id="@+id/btnMedical"
-                android:layout_width="80dp"
-                android:layout_height="80dp"
-                android:layout_margin="12dp"
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:layout_margin="6dp"
                 android:clickable="true"
                 android:focusable="true"
                 android:foreground="?attr/selectableItemBackground"
                 app:cardBackgroundColor="#FFFFFF"
-                app:cardCornerRadius="20dp"
+                app:cardCornerRadius="18dp"
                 app:cardElevation="6dp">
 
                 <ImageView
-                    android:layout_width="50dp"
-                    android:layout_height="50dp"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
                     android:layout_gravity="center"
                     android:contentDescription="Saúde"
                     android:src="@drawable/doctor_icon"
                     app:tint="#3D8B78" />
             </androidx.cardview.widget.CardView>
 
-            <!-- Button 3: Food -->
+            <!-- Button 3: Old People (Right of Doctor) -->
             <androidx.cardview.widget.CardView
-                android:id="@+id/btnFood"
-                android:layout_width="80dp"
-                android:layout_height="80dp"
-                android:layout_margin="12dp"
+                android:id="@+id/btnElderly"
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:layout_margin="6dp"
                 android:clickable="true"
                 android:focusable="true"
                 android:foreground="?attr/selectableItemBackground"
                 app:cardBackgroundColor="#FFFFFF"
-                app:cardCornerRadius="20dp"
+                app:cardCornerRadius="18dp"
                 app:cardElevation="6dp">
 
                 <ImageView
                     android:layout_width="36dp"
                     android:layout_height="36dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="Idoso"
+                    android:src="@drawable/old_people"
+                    app:tint="#3D8B78"/>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Button 4: Food -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/btnFood"
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:layout_margin="6dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground"
+                app:cardBackgroundColor="#FFFFFF"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="6dp">
+
+                <ImageView
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
                     android:layout_gravity="center"
                     android:contentDescription="Alimentação"
                     android:src="@drawable/ic_food" />
@@ -117,9 +141,9 @@
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:gravity="center"
             android:layout_marginTop="20dp"
+            android:gravity="center"
+            android:orientation="horizontal"
             android:paddingHorizontal="8dp">
 
             <!-- Table 1 -->
@@ -127,8 +151,8 @@
                 android:id="@+id/cardTable1"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_weight="1"
                 android:layout_margin="4dp"
+                android:layout_weight="1"
                 app:cardBackgroundColor="#FFFFFF"
                 app:cardCornerRadius="16dp"
                 app:cardElevation="4dp">
@@ -149,10 +173,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L1 C1"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
 
                         <View
                             android:layout_width="1dp"
@@ -163,10 +187,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L1 C2"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
                     </LinearLayout>
 
                     <View
@@ -185,10 +209,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L2 C1"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
 
                         <View
                             android:layout_width="1dp"
@@ -199,10 +223,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L2 C2"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
                     </LinearLayout>
 
                     <View
@@ -221,10 +245,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L3 C1"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
 
                         <View
                             android:layout_width="1dp"
@@ -235,10 +259,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L3 C2"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
                     </LinearLayout>
 
                     <View
@@ -257,10 +281,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L4 C1"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
 
                         <View
                             android:layout_width="1dp"
@@ -271,10 +295,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L4 C2"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
                     </LinearLayout>
 
                     <View
@@ -293,10 +317,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L5 C1"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
 
                         <View
                             android:layout_width="1dp"
@@ -307,10 +331,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L5 C2"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
                     </LinearLayout>
 
                 </LinearLayout>
@@ -321,8 +345,8 @@
                 android:id="@+id/cardTable2"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_weight="1"
                 android:layout_margin="4dp"
+                android:layout_weight="1"
                 app:cardBackgroundColor="#FFFFFF"
                 app:cardCornerRadius="16dp"
                 app:cardElevation="4dp">
@@ -343,10 +367,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L1 C1"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
 
                         <View
                             android:layout_width="1dp"
@@ -357,10 +381,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L1 C2"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
                     </LinearLayout>
 
                     <View
@@ -379,10 +403,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L2 C1"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
 
                         <View
                             android:layout_width="1dp"
@@ -393,10 +417,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L2 C2"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
                     </LinearLayout>
 
                     <View
@@ -415,10 +439,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L3 C1"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
 
                         <View
                             android:layout_width="1dp"
@@ -429,10 +453,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L3 C2"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
                     </LinearLayout>
 
                     <View
@@ -451,10 +475,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L4 C1"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
 
                         <View
                             android:layout_width="1dp"
@@ -465,10 +489,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L4 C2"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
                     </LinearLayout>
 
                     <View
@@ -487,10 +511,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L5 C1"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
 
                         <View
                             android:layout_width="1dp"
@@ -501,10 +525,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L5 C2"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
                     </LinearLayout>
 
                 </LinearLayout>
@@ -515,8 +539,8 @@
                 android:id="@+id/cardTable3"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_weight="1"
                 android:layout_margin="4dp"
+                android:layout_weight="1"
                 app:cardBackgroundColor="#FFFFFF"
                 app:cardCornerRadius="16dp"
                 app:cardElevation="4dp">
@@ -537,10 +561,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L1 C1"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
 
                         <View
                             android:layout_width="1dp"
@@ -551,10 +575,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L1 C2"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
                     </LinearLayout>
 
                     <View
@@ -573,10 +597,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L2 C1"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
 
                         <View
                             android:layout_width="1dp"
@@ -587,10 +611,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L2 C2"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
                     </LinearLayout>
 
                     <View
@@ -609,10 +633,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L3 C1"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
 
                         <View
                             android:layout_width="1dp"
@@ -623,10 +647,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L3 C2"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
                     </LinearLayout>
 
                     <View
@@ -645,10 +669,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L4 C1"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
 
                         <View
                             android:layout_width="1dp"
@@ -659,10 +683,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L4 C2"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
                     </LinearLayout>
 
                     <View
@@ -681,10 +705,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L5 C1"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
 
                         <View
                             android:layout_width="1dp"
@@ -695,10 +719,10 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
+                            android:gravity="center"
                             android:text="L5 C2"
                             android:textColor="#333333"
-                            android:textSize="11sp"
-                            android:gravity="center" />
+                            android:textSize="11sp" />
                     </LinearLayout>
 
                 </LinearLayout>

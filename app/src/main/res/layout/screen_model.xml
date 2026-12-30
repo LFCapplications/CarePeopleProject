@@ -7,7 +7,8 @@
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:background="@drawable/back_ground"
-    tools:context=".MainActivity">
+    tools:context=".MainActivity"
+    tools:theme="@style/Theme.AppCompat.Light.NoActionBar">
 
     <androidx.cardview.widget.CardView
         android:id="@+id/cardToolbar"
@@ -19,22 +20,52 @@
         app:cardBackgroundColor="#3D8B78"
         app:cardCornerRadius="24dp"
         app:cardElevation="6dp">
-
         <androidx.constraintlayout.widget.ConstraintLayout
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:paddingHorizontal="8dp">
+            android:paddingHorizontal="8dp"
+            >
 
+            <!-- SearchView com tema Dark para ícone da Lupa e texto em BRANCO -->
             <androidx.appcompat.widget.SearchView
                 android:id="@+id/SearchView"
-                android:layout_width="match_parent"
+                android:layout_width="0dp"
                 android:layout_height="40dp"
+                android:layout_marginEnd="8dp"
+                app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
                 app:queryHint="O que quer achar?"
-                app:iconifiedByDefault="true"
-                app:layout_constraintTop_toTopOf="parent"
-                app:layout_constraintBottom_toBottomOf="parent"
+                app:iconifiedByDefault="false"
+                app:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
                 app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintEnd_toEndOf="parent" />
+                app:layout_constraintEnd_toStartOf="@id/btnVoltar"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent" />
+
+            <!-- Botão Voltar (Direita) - Usando CardView para garantir bordas 100% arredondadas -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/btnVoltar"
+                android:layout_width="wrap_content"
+                android:layout_height="55dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground"
+                app:cardBackgroundColor="#FFFFFF"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="2dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:paddingHorizontal="14dp"
+                    android:text="Voltar"
+                    android:textColor="#3D8B78"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+            </androidx.cardview.widget.CardView>
 
         </androidx.constraintlayout.widget.ConstraintLayout>
 

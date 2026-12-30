@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">Maemae Project</string>
+    <string name="help_symbol">\?</string>
 </resources>
